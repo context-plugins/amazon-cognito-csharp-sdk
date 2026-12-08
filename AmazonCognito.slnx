@@ -1,0 +1,5 @@
+<Solution>
+    <Folder Name="/src/">
+        <Project Path="src/AmazonCognito/AmazonCognito.csproj" />
+    </Folder>
+</Solution>
